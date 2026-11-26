@@ -1,7 +1,5 @@
 INCLUDEPATH += $$PWD
 
-include($$PWD/items/items.pri)
-
 HEADERS += \
            $$PWD/baseeffectwidget.hpp \
            $$PWD/effectwidget.hpp \
